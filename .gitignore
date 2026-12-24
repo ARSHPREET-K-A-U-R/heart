@@ -1,0 +1,33 @@
+# Virtual environments
+ecg-env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# macOS files
+.DS_Store
+
+# Datasets
+data/
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Old integration archive
+ECG_CNN_Integration.zip

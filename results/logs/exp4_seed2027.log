@@ -1,0 +1,110 @@
+Random seed: 2027
+Using device: mps
+Training and validation normalization successful!
+Class counts: [38105, 710, 2626, 392, 4]
+Sampling weights: [1.0, 5.0, 3.80928635597229, 5.0, 5.0]
+Training samples: 41837
+Validation samples: 7202
+Training batches: 327
+Validation batches: 57
+
+Model initialized successfully!
+Model device: mps
+Loss function: CrossEntropyLoss()
+Optimizer: Adam (
+Parameter Group 0
+    amsgrad: False
+    betas: (0.9, 0.999)
+    capturable: False
+    decoupled_weight_decay: False
+    differentiable: False
+    eps: 1e-08
+    foreach: None
+    fused: None
+    lr: 0.0003
+    maximize: False
+    weight_decay: 0
+)
+Trainable parameters: 46933
+
+Epoch [1/10]
+Training Loss: 0.5577
+Validation Accuracy: 0.8818
+Validation Macro F1: 0.3381
+Best model checkpoint saved!
+
+Epoch [2/10]
+Training Loss: 0.1727
+Validation Accuracy: 0.8398
+Validation Macro F1: 0.3352
+
+Epoch [3/10]
+Training Loss: 0.1026
+Validation Accuracy: 0.8092
+Validation Macro F1: 0.3272
+
+Epoch [4/10]
+Training Loss: 0.0856
+Validation Accuracy: 0.7302
+Validation Macro F1: 0.3159
+
+Epoch [5/10]
+Training Loss: 0.0891
+Validation Accuracy: 0.7785
+Validation Macro F1: 0.3130
+
+Epoch [6/10]
+Training Loss: 0.0697
+Validation Accuracy: 0.8048
+Validation Macro F1: 0.3092
+
+Epoch [7/10]
+Training Loss: 0.0652
+Validation Accuracy: 0.7949
+Validation Macro F1: 0.3290
+
+Epoch [8/10]
+Training Loss: 0.0594
+Validation Accuracy: 0.8119
+Validation Macro F1: 0.3380
+
+Epoch [9/10]
+Training Loss: 0.0556
+Validation Accuracy: 0.8082
+Validation Macro F1: 0.3332
+
+Epoch [10/10]
+Training Loss: 0.0483
+Validation Accuracy: 0.6822
+Validation Macro F1: 0.3246
+
+Training completed!
+Best Validation Macro F1: 0.3380766915833225
+
+Best Model Evaluation
+---------------------
+Best Epoch: 1
+Best Validation Macro F1: 0.3380766915833225
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           N       0.97      0.90      0.93      6108
+           S       0.01      0.02      0.01       106
+           V       0.63      0.90      0.74       964
+           F       0.00      0.00      0.00        20
+           Q       0.00      0.00      0.00         4
+
+    accuracy                           0.88      7202
+   macro avg       0.32      0.36      0.34      7202
+weighted avg       0.91      0.88      0.89      7202
+
+
+Confusion Matrix:
+[[5483  129  479   17    0]
+ [  90    2   14    0    0]
+ [  68   30  866    0    0]
+ [  12    2    6    0    0]
+ [   3    0    1    0    0]]
+
+Training history saved successfully!
